@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+<body>
+
+    <main>
+
+        <!-- form: é o container principal do formulario. Ele guarda todos os campos do formulário-->
+         <!-- Action: esse atributo define o destido dos dados do formulário -->
+
+        <form action="">
+<fieldset>
+    <legend>Preencha os Campos Abaixo</legend>
+
+<!-- Label:  faz a etiqueta do campo-->
+<!--input: onde vai preencher os dados. Posso colocar a div entre eles por questão de fins estéticos-->
+
+<div>
+
+<label for="nome"> Nome:</label>
+<input type="text" name="nome" id="nome" placeholder="digite seu nome"/>
+
+</div>
+
+<div> 
+
+<label for="">E-mail:</label>
+<input type="email" name="email" id="email" placeholder="exemplo@email.com">
+
+</div>
+
+<div>
+    <label for="senha">senha</label>
+    <input type="password" name="senha" id="senha" placeholder="digite sua senha">
+</div>
+
+<div>
+    <label for="datadeNascimento">DatadeNascimento</label>
+    <input type="date" name="data" id="data">
+</div>
+
+<div> 
+    <label for="nomeDaMae">Nome da Mãe</label>
+    <input type="text" name="nomeDaMae" id="nomeDaMae">
+</div>
+
+<div>
+    <label for="estado">Estado</label>
+
+    <select name="estado" id="estado">
+
+<option value="AC">AC</option>
+<option value="RJ">RJ</option>
+<option value="SP">SP</option>
+<option value="ES">ES</option>
+
+    </select>
+</div>
+
+</fieldset>
+
+<!--CHECKBOX, dá para marcar varias opções, diferente do "radio"-->
+
+<fieldset>
+
+    <legend> monte seu açai</legend>
+
+    <input type="checkbox" name="leite em pó" id="leite em po">
+    <label for="">Leite em po</label>
+
+    <input type="checkbox" name="amendoim" id="amendoim">
+    <label for="amendoim">Amendoim</label>
+    
+</fieldset>
+ 
+<fieldset>
+    <legend>Selecione o que deseja</legend>
+
+    <!--checked: serve para deixar a o quadradinho já selecionado, opção.-->
+    <!--div: serve para deixar um embaixo do outro, um ao lado do outro é só não colocar div-->
+
+<div>
+    <input type="checkbox" name="camera" id=" camera" checked>
+    <label for="camera">Ligar a Camera</label>
+</div>
+
+<div>
+    <input type="checkbox" name="microfone" id="microfone">
+    <label for="microfone">Ligar o microfone</label>
+</div>
+
+    <input type="checkbox" name="chat" id="chat">
+    <label for="chat">ter acesso ao chat</label>
+
+    <div>
+    <input type="checkbox" name="aula" id="aula">
+    <label for="aula">Assistir a aula</label>
+    </div>
+
+</fieldset>
+
+<fieldset>
+<legend>selecione seu genero</legend>
+
+<!--O input do tipo radio, precisam trabalhar em grupo. E o grupo é definido através do atributo "name" , todos os "name" precisam ser o mesmo nome (exe.: gênero). Se não for assim eles conseguem marcar mais de uma opção-->
+
+<input type="radio" name="genero" id="masculino">
+<label for="masculino">masculino</label>
+
+<input type="radio" name="genero" id="feminino">
+<label for="feminino">feminino </label>
+
+<input type="radio" name="genero" id="outro">
+<label for="outro">prefiro não informar</label>
+
+
+</fieldset>
+
+
+
+
+        </form>
+    </main>
+
+
+</body>
+</html>
